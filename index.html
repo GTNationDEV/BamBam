@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muni University (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><h1>Muni University (Demo)</h1></header>
+<main class="content">
+  <img class="photo" src="assets/student-photo.svg" alt="Student portrait placeholder">
+  <div class="panel">NAKATO GRACE MARY</div>
+
+  <dl class="info">
+    <dt>STD NO.</dt><dd>0000000001</dd>
+    <dt>REG NO.</dt><dd>2025/U/XXX/00001</dd>
+    <dt>NAME.</dt><dd>NAKATO GRACE MARY</dd>
+    <dt>SEX.</dt><dd>F</dd>
+    <dt>ACC YR.</dt><dd>2026/2027</dd>
+    <dt>STUDY YR.</dt><dd>2</dd>
+    <dt>SEM</dt><dd>1</dd>
+    <dt>PROV.</dt><dd>false</dd>
+    <dt>PROV EXP.</dt><dd>null</dd>
+    <dt>REG BY.</dt><dd>SELF</dd>
+    <dt>A/C BAL.</dt><dd>UGX. 0</dd>
+  </dl>
+
+  <div class="panel">COURSE UNITS</div>
+
+  <ul class="courses">
+    <li><span>(ISM2131) IS INNOVATION AND NEW TECHNOLOGIES</span><b>normal</b></li>
+    <li><span>(ISM2132) INTRODUCTION TO PROBABILITY AND STATISTICS</span><b>normal</b></li>
+    <li><span>(CSM2131) OBJECT ORIENTED PROGRAMMING USING PYTHON</span><b>normal</b></li>
+    <li><span>(ITM2132) MOBILE APPLICATION DEVELOPMENT</span><b>normal</b></li>
+    <li><span>(CMU1103) ETHICS AND PEACE STUDIES</span><b>normal</b></li>
+    <li><span>(ITM2131) COMPUTER NETWORK II (CISCO CERTIFIED NETWORK ASSOCIATE 3 AND 4 SYLLABUS)</span><b>normal</b></li>
+  </ul>
+
+  <section class="accordion">
+    <button class="acc-btn" id="acc-btn" aria-expanded="true" aria-controls="acc-panel">
+      <span class="icon" aria-hidden="true">−</span><span>Student Details</span>
+    </button>
+    <div class="acc-panel" id="acc-panel" role="region" aria-labelledby="acc-btn">
+      <ul>
+        <li>ISM - BACHELOR OF INFORMATION SYSTEMS</li>
+        <li>FTS - TECHNOSCIENCE</li>
+        <li>MU - MUNI UNIVERSITY</li>
+        <li>Campus: MAIN</li>
+        <li>Registered On: SUN 09-AUG-2026 11:12 PM</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">© Demo Project</footer>
+<script src="script.js"></script>
+</body>
+</html>
